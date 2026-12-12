@@ -1,7 +1,7 @@
 url: https://api.aladhan.com/v1/timingsByCity?city=Cairo&country=Egypt
 status: up
 code: 200
-responseTime: 244
-lastUpdated: 2026-12-11T11:58:57.700Z
+responseTime: 330
+lastUpdated: 2026-12-12T12:15:48.664Z
 startTime: 2026-09-26T14:36:50.184Z
 generator: Upptime <https://github.com/upptime/upptime>
